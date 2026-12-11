@@ -2,9 +2,11 @@
 
 A responsive bakery ordering prototype with an English, Russian, and Uzbek interface. Product prices are in Uzbek so‘m, and each basket line calculates **unit price × quantity**.
 
-## Open it
+## Run with Python
 
-Open `index.html` in a modern browser. The app uses local CSS, JavaScript, and bakery photos from `assets/`; no package installation or server is needed.
+Install Python 3, then run `python app.py` from this folder. The Python standard-library server opens the app at `http://127.0.0.1:8000` and saves the demo state to `data.json`. No packages are needed.
+
+You can also open `index.html` directly. In that mode, the app uses browser storage instead of the Python API.
 
 ## Customer features
 
@@ -21,8 +23,12 @@ Open **Settings → Admin panel** to view today's sales and revenue, pickup-time
 
 ## Important
 
-This is a front-end classroom demo. Profile, chat, orders, and admin data are saved only in the current browser using local storage. There is no real registration, shared database, staff chat, payment, or order submission. Admin mode has no authentication and is for demonstration only. Prices and inventory are sample data.
+This is a classroom demo. Profile, chat, orders, and admin data are saved locally in `data.json` when using Python, or in the current browser when opening the HTML directly. There is no real registration, shared database, staff chat, payment, or order submission. Admin mode has no authentication and is for demonstration only. Prices and inventory are sample data. Phone numbers accept digits only.
 
 ### Example order
 
 Add one Standard set and raise its quantity to three: **30,000 × 3 = 90,000 UZS**. Enter `Ali`, choose the Chorsu stall, tomorrow, and 12:00–14:00, then confirm. The pickup preview shows the name, time, three sets, and total.
+
+## Photo credits
+
+Catalog photos for cookies, lemonade, and cappuccino are local copies of Unsplash photographs: [cookies](https://unsplash.com/photos/a-group-of-brown-round-objects-4_iY1XhCciM), [lemonade](https://unsplash.com/photos/clear-drinking-glass-with-yellow-liquid-n2UIhedScXo), and [cappuccino](https://unsplash.com/photos/a-cappuccino-on-a-saucer-with-a-spoon-eUZUX2-v0uM). The bakery-box photos were supplied with the project brief.
